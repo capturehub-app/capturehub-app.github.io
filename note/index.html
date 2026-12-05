@@ -916,7 +916,7 @@
       let title = copyFor('Impossibile leggere la nota', 'Unable to open the note');
       let desc = copyFor('Il link potrebbe essere danneggiato, scaduto o incompleto.', 'The link may be invalid, expired, or incomplete.');
       if (code === 'NOT_FOUND') {
-        title = copyFor('Nota scaduta o non più disponibile', 'Note expired or unavailable');
+        title = copyFor('Link scaduto o disattivato', 'Link expired or disabled');
         desc = copyFor('Chiedi a chi te lo ha inviato di generare un nuovo link da Rementa.', 'Ask the sender to create a new link in Rementa.');
       } else if (code === 'NETWORK' || code === 'RELAY_ERROR') {
         title = copyFor('Errore di connessione', 'Connection error');

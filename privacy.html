@@ -66,7 +66,7 @@
 
     <h2>2. Condivisione note e collaborazione</h2>
     <ul>
-      <li>Quando generi un <strong>link breve</strong>, il relay Cloudflare (<code>capturehub-relay.capturehub-cloud.workers.dev</code>) riceve il contenuto cifrato e lo conserva per 30 giorni. La chiave è nel frammento dell'URL. Chi riceve il link completo può leggere e inoltrare la nota.</li>
+      <li>Quando scegli <strong>Crea link</strong>, il relay Cloudflare (<code>capturehub-relay.capturehub-cloud.workers.dev</code>) riceve una copia cifrata e la rende disponibile per un massimo di 30 giorni. Con <strong>Disattiva link</strong> puoi rimuovere questa copia dal relay prima della scadenza. La chiave è nel frammento dell'URL. Chi riceve il link completo può leggere, copiare e inoltrare la nota. La revoca impedisce nuove aperture del link. Le copie già salvate restano ai destinatari. I link brevi precedenti scadono dopo 30 giorni.</li>
       <li>Quando avvii una <strong>collaborazione in tempo reale</strong>, il relay conserva dati cifrati della stanza e informazioni tecniche per trovare la stanza e sincronizzare i partecipanti. Il codice di accesso scade dopo 7 giorni. La scadenza del codice è distinta dalla durata della stanza. L'autore può terminare la collaborazione, rimuovendo dal relay i contenuti cifrati della stanza.</li>
       <li>Se scegli di esportare, condividere tramite un'altra app o sincronizzare il calendario, i dati selezionati vengono consegnati al destinatario, all'app o al fornitore di calendario scelto.</li>
     </ul>

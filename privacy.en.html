@@ -30,7 +30,7 @@
     </ul>
     <h2>Sharing and collaboration</h2>
     <ul>
-      <li>When you create a short link, the Cloudflare relay at <code>capturehub-relay.capturehub-cloud.workers.dev</code> receives encrypted content and keeps it for 30 days. The decryption key is in the link fragment. Anyone with the complete link can read and forward the note.</li>
+      <li>When you choose <strong>Create link</strong>, the Cloudflare relay at <code>capturehub-relay.capturehub-cloud.workers.dev</code> receives an encrypted copy and makes it available for up to 30 days. Choose <strong>Disable link</strong> to remove this copy from the relay sooner. The decryption key is in the link fragment. Anyone with the complete link can read, copy, and forward the note. Revocation prevents new opens of the link. Previously saved copies remain available to their recipients. Older short links expire after 30 days.</li>
       <li>When you start live collaboration, the relay stores encrypted room data and technical information to find the room and synchronize participants. The invite code expires after 7 days. The room remains active independently of that expiry. The owner can end collaboration and remove the encrypted room contents from the relay.</li>
       <li>If you export or share via another app or sync a calendar, the selected data is delivered to the recipient, app, or calendar provider you choose.</li>
     </ul>
