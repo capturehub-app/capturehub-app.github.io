@@ -6,13 +6,16 @@
   <meta name="description" content="Rementa per Android raccoglie note, immagini, documenti, registrazioni e link in un archivio ricercabile." data-en-content="Rementa for Android keeps notes, photos, documents, recordings, and links in a searchable library.">
   <meta name="theme-color" content="#131b19">
   <link rel="icon" href="assets/rementa-icon.png">
-  <link rel="canonical" href="https://capturehub-app.github.io/">
+  <link rel="canonical" href="https://rementa.pages.dev/">
   <title data-en="Rementa — Notes, voice, and ideas in one place">Rementa — Note, voce e idee in un solo posto</title>
   <script src="site-language.js"></script>
   <script>
     const fragment = new URLSearchParams(location.hash.slice(1));
     const query = new URLSearchParams(location.search);
-    if (['d', 's'].some(key => fragment.has(key) || query.has(key))) {
+    const sharedNote = ['d', 's'].some(key => fragment.has(key) || query.has(key));
+    if (location.hostname === 'capturehub-app.github.io') {
+      location.replace('https://rementa.pages.dev' + (sharedNote ? '/note/' : '/') + location.search + location.hash);
+    } else if (sharedNote) {
       location.replace('./note/' + location.search + location.hash);
     }
   </script>
