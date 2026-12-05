@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="assets/rementa-icon.png">
+  <title>Privacy policy — Rementa</title>
+  <style>
+    :root { color-scheme: light dark; font: 16px/1.65 system-ui, sans-serif; }
+    body { margin: 0; padding: 32px 20px; }
+    main { max-width: 720px; margin: auto; }
+    h1 { line-height: 1.15; }
+    h2 { margin-top: 24px; font-size: 1.15rem; }
+    a { text-underline-offset: .2em; }
+  </style>
+</head>
+<body>
+  <main>
+    <a href="./">Rementa</a>
+    <h1>Privacy policy</h1>
+    <p>Last updated December 5, 2026.</p>
+    <p>Rementa stores your notes, images, recordings, scans, and search index on your device. Some optional features use external services, as described below.</p>
+    <h2>On-device processing and diagnostics</h2>
+    <ul>
+      <li>Notes, drawings, photos, documents, recordings, links, tasks, and events you create or import are stored locally.</li>
+      <li>Local models perform analysis, semantic search, OCR, and Whisper transcription on your device. When you request a model download, Rementa downloads weights from Hugging Face over HTTPS and verifies the files.</li>
+      <li>When you dictate a prompt, Rementa may use the speech recognition service configured in Android. That service may send audio to its own servers for transcription.</li>
+      <li>Google ML Kit processes inputs on your device and sends diagnostic and usage metrics to Google over HTTPS, including information about the device, identifiers, performance, errors, and configured language. See <a href="https://developers.google.com/ml-kit/android-data-disclosure">Google ML Kit data disclosure</a> for details.</li>
+      <li>Camera, microphone, calendar, NFC, notifications, and overlay access support the corresponding features you choose to use.</li>
+    </ul>
+    <h2>Sharing and collaboration</h2>
+    <ul>
+      <li>When you create a short link, the Cloudflare relay at <code>capturehub-relay.capturehub-cloud.workers.dev</code> receives encrypted content and keeps it for 30 days. The decryption key is in the link fragment. Anyone with the complete link can read and forward the note.</li>
+      <li>When you start live collaboration, the relay stores encrypted room data and technical information to find the room and synchronize participants. The invite code expires after 7 days. The room remains active independently of that expiry. The owner can end collaboration and remove the encrypted room contents from the relay.</li>
+      <li>If you export or share via another app or sync a calendar, the selected data is delivered to the recipient, app, or calendar provider you choose.</li>
+    </ul>
+    <h2>External links</h2>
+    <p>If link analysis is enabled in settings, saving a URL may contact its website to obtain the title, a preview, or public article text.</p>
+    <h2>Retention and deletion</h2>
+    <p>Rementa has no advertising SDK and does not sell personal data. You can delete notes and empty the trash, or remove the app to delete its local data. Manage exported files, copies already received by others, and data saved in other apps at those destinations.</p>
+    <p>When you send a report, the Rementa team receives its category, the excerpt you confirmed, and the date received. The relay keeps reports for 30 days for review and keeps an identifier derived from the IP address for one hour to limit misuse.</p>
+    <h2>Contact</h2>
+    <p>For support, privacy questions, or requests to remove content from the relay, contact <a href="mailto:rementa.contact@gmail.com">rementa.contact@gmail.com</a>.</p>
+  </main>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Informativa sulla Privacy — Rementa</title>
+  <script src="site-language.js"></script>
+  <script>if (document.documentElement.lang === 'en') location.replace('privacy.en.html');</script>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f7f7f9;
+      --card: #ffffff;
+      --text: #1b1c1e;
+      --muted: #5c5f66;
+      --accent: #2d62ed;
+      --border: #e3e5ea;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111316;
+        --card: #1a1d22;
+        --text: #eceef2;
+        --muted: #a1a6b0;
+        --accent: #7aa2ff;
+        --border: #2a2f38;
+      }
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    main {
+      max-width: 760px;
+      margin: 32px auto;
+      padding: 28px 24px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+    }
+    h1 { margin-top: 0; font-size: 1.7rem; }
+    h2 { margin-top: 1.6rem; font-size: 1.15rem; }
+    p, li { color: var(--text); }
+    .meta { color: var(--muted); font-size: 0.92rem; }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Informativa sulla Privacy — Rementa</h1>
+    <p class="meta">Ultimo aggiornamento: 5 dicembre 2026</p>
+
+    <p>Rementa archivia note, immagini, registrazioni, scansioni e indici sul dispositivo. Alcune funzioni facoltative comunicano con servizi esterni, come descritto di seguito.</p>
+
+    <h2>1. Dati trattati sul dispositivo</h2>
+    <ul>
+      <li><strong>Contenuti creati o importati</strong>: note di testo, disegni, foto, documenti, registrazioni vocali, link ed eventi/attività estratti restano nel database locale dell'app sul dispositivo.</li>
+      <li><strong>Modelli AI locali</strong>: l'elaborazione AI (comprensione, ricerca semantica, OCR e trascrizione Whisper) avviene on-device. I pesi dei modelli vengono scaricati separatamente su richiesta dell'utente da Hugging Face tramite connessione HTTPS verificata.</li>
+      <li><strong>Dettatura di sistema</strong>: quando attivi il microfono per dettare un prompt, Rementa può usare il servizio di riconoscimento vocale configurato in Android. Quel servizio può inviare l'audio ai propri server per trascriverlo. La trascrizione tramite il modello Whisper locale avviene sul dispositivo.</li>
+      <li><strong>Diagnostica Google ML Kit</strong>: le librerie ML Kit elaborano i contenuti sul dispositivo e inviano a Google, via HTTPS, informazioni diagnostiche e di utilizzo come caratteristiche del dispositivo, identificatori, prestazioni, errori e lingua configurata. Per i dettagli consulta la <a href="https://developers.google.com/ml-kit/android-data-disclosure">documentazione di Google ML Kit</a>.</li>
+      <li><strong>Permessi opzionali</strong>: Fotocamera (scansioni/foto), Microfono (note vocali e dettatura), Calendario (sincronizzazione bidirezionale opzionale), NFC (trasferimento note P2P), Notifiche (promemoria/Pomodoro) e Finestra sovrapposta (pulsante rapido opzionale). Ogni permesso viene richiesto solo quando attivi la relativa funzione.</li>
+    </ul>
+
+    <h2>2. Condivisione note e collaborazione</h2>
+    <ul>
+      <li>Quando generi un <strong>link breve</strong>, il relay Cloudflare (<code>capturehub-relay.capturehub-cloud.workers.dev</code>) riceve il contenuto cifrato e lo conserva per 30 giorni. La chiave è nel frammento dell'URL. Chi riceve il link completo può leggere e inoltrare la nota.</li>
+      <li>Quando avvii una <strong>collaborazione in tempo reale</strong>, il relay conserva dati cifrati della stanza e informazioni tecniche per trovare la stanza e sincronizzare i partecipanti. Il codice di accesso scade dopo 7 giorni. La scadenza del codice è distinta dalla durata della stanza. L'autore può terminare la collaborazione, rimuovendo dal relay i contenuti cifrati della stanza.</li>
+      <li>Se scegli di esportare, condividere tramite un'altra app o sincronizzare il calendario, i dati selezionati vengono consegnati al destinatario, all'app o al fornitore di calendario scelto.</li>
+    </ul>
+
+    <h2>3. Analisi link esterni</h2>
+    <p>Se abilitato nelle impostazioni, quando salvi un URL l'app può contattare il sito di destinazione per estrarre titolo, anteprima o testo pubblico dell'articolo.</p>
+
+    <h2>4. Conservazione ed eliminazione</h2>
+    <p>Rementa non vende dati personali e non include SDK pubblicitari. Puoi eliminare singole note e svuotare il cestino, oppure disinstallare l'app per rimuoverne i dati locali. Le copie esportate, quelle già ricevute da altri utenti e i dati salvati in applicazioni esterne si gestiscono nelle rispettive destinazioni.</p>
+    <p>Se invii una segnalazione, il team Rementa riceve la categoria, l’estratto di testo confermato e la data di ricezione. Il relay conserva la segnalazione per 30 giorni per valutarla e conserva un identificatore derivato dall’indirizzo IP per un’ora per limitare gli abusi.</p>
+
+    <h2>5. Contatti</h2>
+    <p>Per assistenza, richieste sulla privacy o rimozione di contenuti dal relay, contatta il team Rementa a <a href="mailto:rementa.contact@gmail.com">rementa.contact@gmail.com</a>.</p>
+  </main>
+</body>
+</html>
