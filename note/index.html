@@ -435,6 +435,8 @@
   <script>
     const copyFor = window.rementaText;
     const RELAY_BASE_URL = 'https://capturehub-relay.capturehub-cloud.workers.dev';
+    // A second note can arrive as a fragment change in the same browser tab.
+    window.addEventListener('hashchange', () => window.location.reload());
 
     function extractTokenParam(key) {
       const sources = [
